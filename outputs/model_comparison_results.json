@@ -1,0 +1,36 @@
+{
+    "validation_period": {
+        "start": "2017-06-17",
+        "end": "2017-08-15",
+        "rows": 100000,
+        "training_rows": 300000
+    },
+    "models": [
+        {
+            "model": "XGBoost",
+            "MAE": 107.4827,
+            "RMSE": 284.7794,
+            "R2": 0.952457,
+            "fit_and_prediction_seconds": 0.18
+        },
+        {
+            "model": "Linear Regression",
+            "MAE": 472.5554,
+            "RMSE": 1030.3137,
+            "R2": 0.377685,
+            "fit_and_prediction_seconds": 1.19
+        },
+        {
+            "model": "Random Forest",
+            "MAE": 82.2687,
+            "RMSE": 286.3461,
+            "R2": 0.951932,
+            "fit_and_prediction_seconds": 24.9
+        }
+    ],
+    "ranking_by_rmse": [
+        "XGBoost",
+        "Random Forest",
+        "Linear Regression"
+    ]
+}

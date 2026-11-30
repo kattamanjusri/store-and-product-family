@@ -1,0 +1,25 @@
+{
+    "model": "XGBoost",
+    "mae": 107.4827,
+    "rmse": 284.7794,
+    "r2": 0.952457,
+    "training_rows": 300000,
+    "validation_rows": 100000,
+    "training_end_date": "2017-06-16",
+    "validation_start_date": "2017-06-17",
+    "validation_end_date": "2017-08-15",
+    "features": [
+        "store_nbr",
+        "family",
+        "onpromotion",
+        "city",
+        "state",
+        "type",
+        "cluster",
+        "is_holiday",
+        "year",
+        "month",
+        "day",
+        "day_of_week"
+    ]
+}

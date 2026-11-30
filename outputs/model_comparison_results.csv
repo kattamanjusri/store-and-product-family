@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,fit_and_prediction_seconds
+XGBoost,107.4827,284.7794,0.952457,0.18
+Random Forest,82.2687,286.3461,0.951932,24.9
+Linear Regression,472.5554,1030.3137,0.377685,1.19

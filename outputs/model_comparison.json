@@ -1,0 +1,24 @@
+
+{
+  "validation_period": {
+    "start": "2017-06-17",
+    "end": "2017-08-15",
+    "rows": 100000
+  },
+  "models": {
+    "XGBoost": {
+      "MAE": 107.4827,
+      "RMSE": 284.7794,
+      "R2": 0.952457
+    },
+    "Historical-mean baseline": {
+      "MAE": 158.1277,
+      "RMSE": 583.2587,
+      "R2": 0.800568
+    }
+  },
+  "improvement_percent": {
+    "MAE_reduction": 32.0,
+    "RMSE_reduction": 51.2
+  }
+}
